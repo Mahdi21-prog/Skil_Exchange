@@ -9,7 +9,7 @@ A full-stack web platform where users can share and learn skills from one anothe
 
 **Course:** CSE 224 — Database Management System Lab
 **Institution:** Metropolitan University, Sylhet
-**Submitted by:** Nabil Abdullah Chowdhury (242-115-158) & Shahidul Islam Kamran (242-115-178)
+**Submitted by:** Mustafizur Rahman Mahdi  (242-115-316) & Arefin Mahi (242-115-055)
 
 ---
 
